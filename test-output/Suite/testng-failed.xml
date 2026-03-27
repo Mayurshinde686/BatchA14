@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="Basic.TestCase2">
+        <methods>
+          <include name="postCondition"/>
+          <include name="preCondition"/>
+          <include name="socialMedia"/>
+        </methods>
+      </class> <!-- Basic.TestCase2 -->
+      <class name="Basic.CreatingDependency">
+        <methods>
+          <include name="createAccount"/>
+          <include name="updateAccount"/>
+        </methods>
+      </class> <!-- Basic.CreatingDependency -->
+      <class name="Basic.Prioritization">
+        <methods>
+          <include name="rcb"/>
+          <include name="mi"/>
+        </methods>
+      </class> <!-- Basic.Prioritization -->
+      <class name="Basic.OrangeHrm">
+        <methods>
+          <include name="myLeave"/>
+          <include name="postCondition"/>
+          <include name="myTimeSheet"/>
+          <include name="timeSheets"/>
+          <include name="applyLeave"/>
+          <include name="preCondition"/>
+        </methods>
+      </class> <!-- Basic.OrangeHrm -->
+      <class name="Basic.orangeHere">
+        <methods>
+          <include name="main"/>
+        </methods>
+      </class> <!-- Basic.orangeHere -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
